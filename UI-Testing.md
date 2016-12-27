@@ -2,7 +2,7 @@
   
 Today we are going to start talk about how we do tests at FancyGrid.  
 We decided to start not from Unit Tests since there are many articles about it.  
-In Testing world there are many approaches and ways, but by our mind  
+In Testing world there are many approaches and ways but by our mind  
 the most excited and efficient by result is UI Testing.  
   
 ##UI Testing: An Overview  
@@ -16,22 +16,22 @@ Unit Tests attempt to isolate small pieces of code and objectively verify applic
 There are not many tools for this.  
 The most famous is Selenium(WebDriver).  
 Selenium is number one solution for this area.  
-But to be honest, it does not suit for us on 100%.  
-We mark this solution on 45% of what we need.  
+But to be honest it does not suit for us on 100%.  
+We mark this solution on 45% from what we need.  
   
 Here is our view of right UI Testing tool:  
 1 - Variety of dom events. And sorely Selenium lacks at this point.  
 2 - The way of automation work. It means recording events automatic.  
-There is not way to do it. When you need to write hundreds of tests  
+There is not way to do it over Selenium. When you need to write hundreds of tests  
 without this feature you will waste vast of time.  
-3 - Elegant API and documentation. Maybe we are too picky, but when we worked   
-with Selenium, we often read sources of tool to get can we staff that we need and how to do it.  
+3 - Elegant API and documentation. Maybe we are too picky but when we worked   
+with Selenium we often viewed sources of tool to get can we staff that we need and how to do it.  
 We are sure that such kind of tool must be good documented.  
   
 And accidentally we came across on [Siesta](http://www.bryntum.com/products/siesta/).  
 
 ##Siesta  
-Siesta is one of product of Bryntum(Swedish IT start-up)  
+Siesta is product of Bryntum(Swedish IT start-up)  
 Let us quote from official site.  
 "Siesta is a JavaScript unit testing tool that can help you test any JavaScript code and also perform  
 testing of the DOM and simulate user interactions. The tool can be used together with any type   
@@ -293,5 +293,5 @@ StartTest(function(t){
 ##Summary:  
 This article is fast overview on UI Testing issue.    
 The main we wanted to share - UI Testing is very efficient approach that   
-helps to increase stability on product in several times.   
-And the best tool for Enterprise Tests by our mind is Siesta of Bryntum.  
+help to increase stability on product in several times.   
+And the best tool for Enterprise both UI and Unit Tests is Siesta of Bryntum.  
