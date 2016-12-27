@@ -25,7 +25,7 @@ Here is our view of right UI Testing tool:
 There is not way to do it over Selenium. When you need to write hundreds of tests  
 without this feature you will waste vast of time.  
 3 - Elegant API and documentation. Maybe we are too picky but when we worked   
-with Selenium we often viewed sources of tool to get can we staff that we need and how to do it.  
+with Selenium we often viewed sources of tool to get can we do the staff that we need and how to do it.  
 We are sure that such kind of tool must be good documented.  
   
 And accidentally we came across on [Siesta](http://www.bryntum.com/products/siesta/).  
@@ -39,7 +39,7 @@ of JavaScript codebase – jQuery, Ext JS, React, Angular etc. Using the API, yo
 many types of assertions ranging from simple logical JS object comparisons to verifying  
 that an HTML element is visible in the DOM."  
   
-It's Key Features are exactly we was searching for.  
+It's Key Features are exactly we were searching for.  
 Features: 
 * Short learning curve.
 * Completely web based, no need to install any extra software.
