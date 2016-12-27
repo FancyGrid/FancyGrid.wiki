@@ -1,6 +1,6 @@
 #Tests for Enterprise: UI Testing  
   
-Today we are going to start talk about how we do tests of FancyGrid.  
+Today we are going to start talk about how we do tests at FancyGrid.  
 We decided to start not from Unit Tests since there are many articles about it.  
 In Testing world there are many approaches and ways, but by our mind  
 the most excited and efficient by result is UI Testing.  
